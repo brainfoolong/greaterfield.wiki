@@ -5,7 +5,7 @@ See https://github.com/brainfoolong/greaterfield#how-to-install-the-development-
 * Before you even try to implement new features, first create an issue and talk with us what you want to contribute. Maybe it's a feature that we do not want to implement.
 * After you've talked with us in the issue and we all think it's a good idea, you can start development.
 
-# How to add a new features
+# How to add new features
 New features are generally "new options" in the menu. This means you add a complete new features in the same way as the existing ones.
 
 1. Name your option - Short and speaking name. Add the config key to `gf.config.keys`. Search for the doc comment `Configuration keys and handlers` to find it fast.
