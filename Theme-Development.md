@@ -1,1 +1,0 @@
-Head to https://github.com/brainfoolong/greaterfield-themes
